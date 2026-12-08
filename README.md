@@ -17,26 +17,9 @@ If you are wiring up **AI agents**, MCP tools, or scripts, use the [healthbeauty
 - [`llms.txt`](https://healthbeautyicons.com/llms.txt)
 - [`agent-instructions.md`](https://healthbeautyicons.com/agent-instructions.md)
 
-## React (Lucide-style)
-
-Install the [`health-beauty-icons`](https://www.npmjs.com/package/health-beauty-icons) npm package for named, tree-shakeable React components with `size` and `color` props:
-
-```bash
-npm install health-beauty-icons
-```
-
-```tsx
-import { DentalChair, BloodPressure, ClayMask } from "health-beauty-icons/react";
-
-<DentalChair size={32} color="currentColor" aria-label="Dental chair" />
-<ClayMask size={24} className="text-teal-700" />
-```
-
-Regenerate components after syncing SVGs: `npm run build:react` (see [CONTRIBUTING.md](CONTRIBUTING.md)).
-
 ## What's in this repo
 
-About 15% of each Classic specialty pack, as **SVG and PNG** files under [`icons/`](icons/), plus an optional **[`health-beauty-icons`](https://www.npmjs.com/package/health-beauty-icons)** npm package with React components (`health-beauty-icons/react`).
+About 15% of each Classic specialty pack, as **SVG and PNG** files under [`icons/`](icons/).
 
 <!-- readme-previews:start -->
 

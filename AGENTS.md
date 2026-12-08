@@ -7,5 +7,3 @@ This repository is the **free Classic sampler** SVG/PNG tree only (CC BY 4.0). F
 - https://healthbeautyicons.com/agent-instructions.md
 
 Human browse: https://healthbeautyicons.com/free-health-icons
-
-React components (npm): install `health-beauty-icons`, import from `health-beauty-icons/react` (see repo `react/README.md`).

@@ -1,5 +1,6 @@
 {
   "name": "health-beauty-icons",
+  "private": true,
   "version": "1.0.0",
   "description": "100+ free Classic health & beauty icons (dentistry, clinic, beauty, hospital, hair salon, nutrition) as SVG, PNG and React components. CC BY 4.0.",
   "license": "CC-BY-4.0",

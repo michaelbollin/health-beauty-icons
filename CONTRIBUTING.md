@@ -11,7 +11,7 @@ After updating `icons/`:
 
 ```bash
 node scripts/generate-readme-previews.mjs
-npm run build:react
+npm run build:react   # optional: React components (not published to npm)
 node scripts/build-release-zip.mjs   # optional smoke test
 ```
 
