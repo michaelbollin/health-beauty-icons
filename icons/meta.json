@@ -1,0 +1,439 @@
+{
+  "syncedAt": "2026-12-08T00:35:26.615Z",
+  "iconCount": 103,
+  "site": "https://healthbeautyicons.com",
+  "packs": [
+    "beauty",
+    "clinic",
+    "dentistry",
+    "hair-salon",
+    "hospital",
+    "nutrition"
+  ],
+  "icons": {
+    "beauty": [
+      {
+        "slug": "anti_aging",
+        "label": "Anti Aging"
+      },
+      {
+        "slug": "aromatherapy_diffuser",
+        "label": "Aromatherapy Diffuser"
+      },
+      {
+        "slug": "bath_bomb",
+        "label": "Bath Bomb"
+      },
+      {
+        "slug": "bath_salts",
+        "label": "Bath Salts"
+      },
+      {
+        "slug": "bathrobe",
+        "label": "Bathrobe"
+      },
+      {
+        "slug": "blush_compact",
+        "label": "Blush Compact"
+      },
+      {
+        "slug": "body_lotion",
+        "label": "Body Lotion"
+      },
+      {
+        "slug": "body_scrub",
+        "label": "Body Scrub"
+      },
+      {
+        "slug": "botox_cosmetic",
+        "label": "Botox Cosmetic"
+      },
+      {
+        "slug": "bronzer",
+        "label": "Bronzer"
+      },
+      {
+        "slug": "brow_tint",
+        "label": "Brow Tint"
+      },
+      {
+        "slug": "clay_mask",
+        "label": "Clay Mask"
+      },
+      {
+        "slug": "cleansing_oil",
+        "label": "Cleansing Oil"
+      },
+      {
+        "slug": "concealer",
+        "label": "Concealer"
+      },
+      {
+        "slug": "cotton_pads",
+        "label": "Cotton Pads"
+      },
+      {
+        "slug": "cotton_swabs",
+        "label": "Cotton Swabs"
+      },
+      {
+        "slug": "cruelty_free",
+        "label": "Cruelty Free"
+      },
+      {
+        "slug": "cucumber_eyes",
+        "label": "Cucumber Eyes"
+      },
+      {
+        "slug": "derma_roller",
+        "label": "Derma Roller"
+      },
+      {
+        "slug": "dermal_filler",
+        "label": "Dermal Filler"
+      },
+      {
+        "slug": "dry_skin",
+        "label": "Dry Skin"
+      }
+    ],
+    "clinic": [
+      {
+        "slug": "allergy",
+        "label": "Allergy"
+      },
+      {
+        "slug": "annual_physical",
+        "label": "Annual Physical"
+      },
+      {
+        "slug": "asthma",
+        "label": "Asthma"
+      },
+      {
+        "slug": "back_pain",
+        "label": "Back Pain"
+      },
+      {
+        "slug": "bandage",
+        "label": "Bandage"
+      },
+      {
+        "slug": "blood_draw",
+        "label": "Blood Draw"
+      },
+      {
+        "slug": "blood_pressure",
+        "label": "Blood Pressure"
+      },
+      {
+        "slug": "body_pain",
+        "label": "Body Pain"
+      },
+      {
+        "slug": "bronchitis",
+        "label": "Bronchitis"
+      },
+      {
+        "slug": "chills",
+        "label": "Chills"
+      },
+      {
+        "slug": "cholesterol_screening",
+        "label": "Cholesterol Screening"
+      },
+      {
+        "slug": "chronic_care",
+        "label": "Chronic Care"
+      },
+      {
+        "slug": "clinic_ambulance",
+        "label": "Clinic Ambulance"
+      },
+      {
+        "slug": "clinic_hours",
+        "label": "Clinic Hours"
+      },
+      {
+        "slug": "cold",
+        "label": "Cold"
+      },
+      {
+        "slug": "contraception",
+        "label": "Contraception"
+      },
+      {
+        "slug": "coughing",
+        "label": "Coughing"
+      },
+      {
+        "slug": "covid_test",
+        "label": "COVID Test"
+      },
+      {
+        "slug": "cryotherapy",
+        "label": "Cryotherapy"
+      },
+      {
+        "slug": "diabetes",
+        "label": "Diabetes"
+      },
+      {
+        "slug": "doctor_female",
+        "label": "Doctor (Female)"
+      },
+      {
+        "slug": "doctor_male",
+        "label": "Doctor (Male)"
+      },
+      {
+        "slug": "ecg_test",
+        "label": "ECG Test"
+      },
+      {
+        "slug": "family_medicine",
+        "label": "Family Medicine"
+      }
+    ],
+    "dentistry": [
+      {
+        "slug": "air_water_syringe",
+        "label": "Air-Water Syringe"
+      },
+      {
+        "slug": "bitewing_xray",
+        "label": "Bitewing X-Ray"
+      },
+      {
+        "slug": "braces",
+        "label": "Braces Close-Up"
+      },
+      {
+        "slug": "broken_tooth",
+        "label": "Broken Tooth"
+      },
+      {
+        "slug": "cbct_scan",
+        "label": "CBCT Scan"
+      },
+      {
+        "slug": "clinic_location",
+        "label": "Clinic Location"
+      },
+      {
+        "slug": "clinic_open_hours",
+        "label": "Clinic Open Hours"
+      },
+      {
+        "slug": "cracked_tooth",
+        "label": "Cracked Tooth"
+      },
+      {
+        "slug": "curing_light",
+        "label": "Curing Light"
+      },
+      {
+        "slug": "dental_abscess",
+        "label": "Dental Abscess"
+      },
+      {
+        "slug": "dental_ambulance",
+        "label": "Dental Ambulance"
+      },
+      {
+        "slug": "dental_bridge",
+        "label": "Dental Bridge"
+      },
+      {
+        "slug": "dental_chair",
+        "label": "Dental Chair"
+      },
+      {
+        "slug": "dental_cleaning",
+        "label": "Dental Cleaning"
+      },
+      {
+        "slug": "dental_clinic",
+        "label": "Dental Clinic"
+      },
+      {
+        "slug": "dental_crown",
+        "label": "Dental Crown Prosthetic"
+      },
+      {
+        "slug": "dental_delivery_unit",
+        "label": "Dental Delivery Unit"
+      },
+      {
+        "slug": "dental_emergency",
+        "label": "Dental Emergency"
+      }
+    ],
+    "hair-salon": [
+      {
+        "slug": "bangs",
+        "label": "Bangs"
+      },
+      {
+        "slug": "bob_haircut",
+        "label": "Bob Haircut"
+      },
+      {
+        "slug": "braided_hair",
+        "label": "Braided Hair"
+      },
+      {
+        "slug": "curly_hair",
+        "label": "Curly Hair"
+      },
+      {
+        "slug": "diffuser_attachment",
+        "label": "Diffuser Attachment"
+      },
+      {
+        "slug": "dry_shampoo",
+        "label": "Dry Shampoo"
+      },
+      {
+        "slug": "hair_bun",
+        "label": "Hair Bun"
+      },
+      {
+        "slug": "hair_clippers",
+        "label": "Hair Clippers"
+      },
+      {
+        "slug": "hair_foils",
+        "label": "Hair Foils"
+      },
+      {
+        "slug": "hair_rollers",
+        "label": "Hair Rollers"
+      },
+      {
+        "slug": "heat_protectant",
+        "label": "Heat Protectant"
+      }
+    ],
+    "hospital": [
+      {
+        "slug": "blood_transfusion",
+        "label": "Blood Transfusion"
+      },
+      {
+        "slug": "cardiology",
+        "label": "Cardiology"
+      },
+      {
+        "slug": "chemotherapy",
+        "label": "Chemotherapy"
+      },
+      {
+        "slug": "crutches",
+        "label": "Crutches"
+      },
+      {
+        "slug": "defibrillator",
+        "label": "Defibrillator"
+      },
+      {
+        "slug": "defibrillator_box",
+        "label": "Defibrillator Box"
+      },
+      {
+        "slug": "dialysis",
+        "label": "Dialysis"
+      },
+      {
+        "slug": "emergency_department",
+        "label": "Emergency Department"
+      },
+      {
+        "slug": "gift_shop",
+        "label": "Gift Shop"
+      },
+      {
+        "slug": "hospital_administrator",
+        "label": "Hospital Administrator"
+      },
+      {
+        "slug": "hospital_cafeteria",
+        "label": "Hospital Cafeteria"
+      },
+      {
+        "slug": "hospital_chapel",
+        "label": "Hospital Chapel"
+      },
+      {
+        "slug": "hospital_patient",
+        "label": "Hospital Patient"
+      },
+      {
+        "slug": "hospital_pharmacy",
+        "label": "Hospital Pharmacy"
+      },
+      {
+        "slug": "hospital_waiting_area",
+        "label": "Hospital Waiting Area"
+      },
+      {
+        "slug": "inpatient_care",
+        "label": "Inpatient Care"
+      },
+      {
+        "slug": "intensive_care_unit",
+        "label": "Intensive Care Unit"
+      }
+    ],
+    "nutrition": [
+      {
+        "slug": "bread",
+        "label": "Bread"
+      },
+      {
+        "slug": "breakfast",
+        "label": "Breakfast"
+      },
+      {
+        "slug": "calories",
+        "label": "Calories"
+      },
+      {
+        "slug": "carbohydrates",
+        "label": "Carbohydrates"
+      },
+      {
+        "slug": "cheese",
+        "label": "Cheese"
+      },
+      {
+        "slug": "chicken",
+        "label": "Chicken"
+      },
+      {
+        "slug": "cooking_oil",
+        "label": "Cooking Oil"
+      },
+      {
+        "slug": "diet_calendar",
+        "label": "Diet Calendar"
+      },
+      {
+        "slug": "diet_plan",
+        "label": "Diet Plan"
+      },
+      {
+        "slug": "dinner",
+        "label": "Dinner"
+      },
+      {
+        "slug": "egg",
+        "label": "Egg"
+      },
+      {
+        "slug": "fat",
+        "label": "Fat"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "health-beauty-icons",
+  "version": "1.0.0",
+  "description": "100+ free Classic health & beauty icons (dentistry, clinic, beauty, hospital, hair salon, nutrition) as SVG, PNG and React components. CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "type": "module",
+  "sideEffects": false,
+  "homepage": "https://healthbeautyicons.com/free-health-icons",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/michaelbollin/health-beauty-icons.git"
+  },
+  "bugs": {
+    "url": "https://healthbeautyicons.com/contact"
+  },
+  "keywords": [
+    "icons",
+    "svg",
+    "react",
+    "health-icons",
+    "medical-icons",
+    "dental-icons",
+    "beauty-icons",
+    "spa-icons",
+    "salon-icons",
+    "nutrition-icons",
+    "outline-icons"
+  ],
+  "files": [
+    "react/dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "exports": {
+    "./react": {
+      "types": "./react/dist/index.d.ts",
+      "import": "./react/dist/index.js",
+      "default": "./react/dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "node-html-parser": "^7.0.1",
+    "react": "^19.2.0",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build:react": "node scripts/build-react.mjs && tsc -p react/tsconfig.json",
+    "prepublishOnly": "npm run build:react"
+  }
+}

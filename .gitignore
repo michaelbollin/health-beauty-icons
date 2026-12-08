@@ -1,0 +1,7 @@
+.DS_Store
+**/.DS_Store
+health-beauty-icons-free-classic.zip
+node_modules/
+react/dist/
+react/src/icons/
+react/src/index.ts
