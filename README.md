@@ -17,9 +17,26 @@ If you are wiring up **AI agents**, MCP tools, or scripts, use the [healthbeauty
 - [`llms.txt`](https://healthbeautyicons.com/llms.txt)
 - [`agent-instructions.md`](https://healthbeautyicons.com/agent-instructions.md)
 
+## npm (React components and SVG files)
+
+Install the [`health-beauty-icons`](https://www.npmjs.com/package/health-beauty-icons) package for **103 named React components** (tree-shakeable, `size` and `color` props) plus the raw SVG files:
+
+```bash
+npm install health-beauty-icons
+```
+
+```tsx
+import { DentalChair, Concealer } from "health-beauty-icons/react";
+
+<DentalChair size={32} color="currentColor" aria-label="Dental chair" />
+<Concealer size={24} className="text-rose-600" />
+```
+
+Plain SVG, no React needed: `health-beauty-icons/icons/dentistry/svg/dental_chair.svg` (for example `import url from "health-beauty-icons/icons/dentistry/svg/dental_chair.svg"` in Vite or Next.js).
+
 ## What's in this repo
 
-About 15% of each Classic specialty pack, as **SVG and PNG** files under [`icons/`](icons/).
+About 15% of each Classic specialty pack, as **SVG and PNG** files under [`icons/`](icons/), plus the [`health-beauty-icons`](https://www.npmjs.com/package/health-beauty-icons) npm package (React components and SVG files).
 
 <!-- readme-previews:start -->
 
