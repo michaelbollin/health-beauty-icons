@@ -180,6 +180,32 @@ Icons by Health & Beauty Icons (https://healthbeautyicons.com), CC BY 4.0
 - **Zip (SVG + PNG):** [Latest release](https://github.com/michaelbollin/health-beauty-icons/releases/latest/download/health-beauty-icons-free-classic.zip)
 - **Browse & search:** [healthbeautyicons.com/free-health-icons](https://healthbeautyicons.com/free-health-icons)
 
+## More free icon sets
+
+Same outline style and the same CC BY 4.0 license:
+
+- **[Food Icons](https://github.com/michaelbollin/food-icons)**: 700+ icons for ingredients, dishes, drinks and kitchen tools. Browse on [foodiconpack.com/free-food-icons](https://foodiconpack.com/free-food-icons).
+
+  <p>
+    <img src="https://raw.githubusercontent.com/michaelbollin/food-icons/main/icons/ingredients/png_small/carrot.png" width="36" alt="carrot" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/food-icons/main/icons/ingredients/png_small/avocado.png" width="36" alt="avocado" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/food-icons/main/icons/dishes/png_small/pizza.png" width="36" alt="pizza" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/food-icons/main/icons/beverages/png_small/americano.png" width="36" alt="americano" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/food-icons/main/icons/utensils/png_small/whisk.png" width="36" alt="whisk" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/food-icons/main/icons/ingredients/png_small/cherry.png" width="36" alt="cherry" />
+  </p>
+
+- **[Trade Icons](https://github.com/michaelbollin/sector-icons)**: 120 icons for plumbers, electricians, HVAC, cleaning, landscaping, auto repair and more trades. Browse on [sectoricons.com/free-trade-icons](https://sectoricons.com/free-trade-icons).
+
+  <p>
+    <img src="https://raw.githubusercontent.com/michaelbollin/sector-icons/main/icons/plumber/png_small/pipe_wrench.png" width="36" alt="pipe wrench" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/sector-icons/main/icons/electrician/png_small/multimeter.png" width="36" alt="multimeter" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/sector-icons/main/icons/hvac-technician/png_small/furnace.png" width="36" alt="furnace" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/sector-icons/main/icons/house-cleaning/png_small/spray_bottle.png" width="36" alt="spray bottle" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/sector-icons/main/icons/landscaper/png_small/leaf_blower.png" width="36" alt="leaf blower" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/sector-icons/main/icons/plumber/png_small/plunger.png" width="36" alt="plunger" />
+  </p>
+
 ## Contact
 
 [healthbeautyicons.com/contact](https://healthbeautyicons.com/contact)
