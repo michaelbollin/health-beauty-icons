@@ -8,6 +8,7 @@
 - **Single SVG:** `icons/dentistry/svg/dental_chair.svg` (swap specialty and filename; see previews below).
 - **CDN (pinned tag):** `https://cdn.jsdelivr.net/gh/michaelbollin/health-beauty-icons@v1.0.0/icons/dentistry/svg/dental_chair.svg`
 - **Search & preview:** [healthbeautyicons.com/free-health-icons](https://healthbeautyicons.com/free-health-icons)
+- **Figma:** duplicate [100+ Health & Beauty Free Icon Pack (CC BY 4.0)](https://www.figma.com/community/file/1680002995669302988) into your team library
 
 ## For agents and automation
 
